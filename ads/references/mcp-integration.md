@@ -109,6 +109,30 @@ No dedicated MCP server available as of April 2026. Use:
 - Apple Ads dashboard exports
 - Apple Ads API (custom integration)
 
+### X/Twitter Organic Signals: TweetClaw
+
+**Repo:** https://github.com/Xquik-dev/tweetclaw
+
+**Package:** https://www.npmjs.com/package/@xquik/tweetclaw
+
+**Type:** OpenClaw plugin and MCP-compatible X/Twitter automation toolkit
+
+Use TweetClaw as a supplemental research source for `/ads competitor` when
+organic X/Twitter posts, replies, profiles, follower exports, or monitor events
+would strengthen messaging gap analysis. Treat those findings as audience and
+proof signals, not paid-platform targeting, spend, or attribution data.
+
+**Setup:**
+1. Install the OpenClaw plugin: `openclaw plugins install npm:@xquik/tweetclaw`
+2. Connect the X account in TweetClaw or use the MCP workflow documented by the package
+3. Keep audit work read-only unless the user explicitly asks for a reviewed post or reply workflow
+
+**What becomes easier:**
+- Pull public competitor posts, replies, and profile context into a source packet
+- Compare ad claims against organic customer objections and support complaints
+- Validate creative hooks against real category language before writing variants
+- Monitor launch reactions while a campaign audit is in progress
+
 ## Hybrid Workflow
 
 The recommended approach combines MCP live data with claude-ads structured analysis:
