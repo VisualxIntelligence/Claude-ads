@@ -31,6 +31,7 @@ tested_with: claude-code v2.x
 | TikTok Creative Center | TikTok | Top ads, trending creative, hashtags |
 | Microsoft Ads | Microsoft | Limited: use auction insights |
 | Apple Ads (App Store) | Apple | Search tab ads, Today tab ads, product page creatives |
+| X/Twitter public posts and replies | X/Twitter | Competitor launch claims, objections, creator reactions, proof gaps |
 
 ### Google Ads Auction Insights
 Available from the user's own Google Ads account:
@@ -67,6 +68,12 @@ Available from the user's own Google Ads account:
 - App Store search: search competitor brand terms to see their Search tab ads
 - Today tab ads: check competitor presence on App Store homepage
 - Custom Product Pages: analyze competitor CPP variants via App Store listings
+
+#### X/Twitter Organic Signals
+- Search competitor handles, brand terms, launch phrases, and category pain terms
+- Capture representative public posts and replies with author, URL, timestamp, query, and visible engagement metrics
+- Use X/Twitter findings as market evidence only, not as paid-platform spend or targeting data
+- Feed repeated objections into messaging gap analysis and creative angle hypotheses
 
 ## 2025-2026 Platform Updates
 
